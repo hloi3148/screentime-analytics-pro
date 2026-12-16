@@ -37,6 +37,9 @@ Tab 3 – Dữ liệu chi tiết: Ô tìm kiếm nhanh theo tên ứng dụng, b
 **3. Cấu trúc thư mục dự án
 
 screentime-analytics-pro/
+
 ├── app_pro.py                      # Mã nguồn chính xử lý dữ liệu và giao diện Streamlit
+
 ├── du_lieu_mau_dien_thoai.csv      # Tệp dữ liệu nhật ký mẫu 14 ngày (tùy chọn)
-└── README.md                       # Tài liệu giới thiệu và hướng dẫn sử dụng dự án
+
+└── Bao_Cao_Du_An_ScreenTime_Streamlit.pdf                       # Tài liệu giới thiệu và hướng dẫn sử dụng dự án
